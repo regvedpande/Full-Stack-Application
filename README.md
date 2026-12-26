@@ -35,7 +35,7 @@ npm ci
 npm start
 ```
 
-Configure a local development MongoDB connection first. Tutorial-derived package names remain in the source; the project does not claim original authorship of upstream example code. Tracked generated dependencies need future repository cleanup.
+Set `MONGODB_URI` to your own MongoDB connection URI in the local environment before starting the backend. Optionally set `MONGODB_DATABASE` (defaults to `telusko`). Do not commit database credentials. Atlas-specific search queries may require Atlas configuration. Tutorial-derived package names remain in the source; the project does not claim original authorship of upstream example code. Tracked generated dependencies need future repository cleanup.
 
 ---
 
