@@ -1,8 +1,21 @@
+![Job Search — FULL-STACK LEARNING PROJECT](docs/portfolio/cover.svg)
+
 # Job Search | Full-Stack Learning Project
 
-**React · Spring Boot · MongoDB**
+`React` &nbsp; `Spring Boot` &nbsp; `MongoDB`
 
 A full-stack learning project with nested Spring/MongoDB job listing API and React UI, plus a separate root JavaScript application.
+
+[Explore the source](#explore-the-source) · [Local development](#local-development) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Learning project | What to explore |
+| :--- | :--- |
+| **Spring job listing API** | React UI |
+| **MongoDB data** | See the implementation and project-specific notes below. |
 
 ## Explore the source
 
@@ -24,4 +37,6 @@ npm start
 
 Configure a local development MongoDB connection first. Tutorial-derived package names remain in the source; the project does not claim original authorship of upstream example code. Tracked generated dependencies need future repository cleanup.
 
-[Back to engineering portfolio](https://github.com/regvedpande)
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
